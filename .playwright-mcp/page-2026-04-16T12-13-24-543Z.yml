@@ -1,0 +1,11 @@
+- generic [ref=e4]:
+  - img [ref=e6]
+  - heading "VEIL" [level=1] [ref=e9]
+  - paragraph [ref=e10]: Confidential AI Negotiation on NEAR
+  - generic [ref=e11]:
+    - generic [ref=e12]: Two parties need to negotiate a deal. But revealing their bottom line gives the other side leverage.
+    - generic [ref=e13]: VEIL uses an AI mediator inside a Trusted Execution Environment to find the optimal deal — without either party revealing their cards.
+  - button "START DEMO" [ref=e14] [cursor=pointer]:
+    - text: START DEMO
+    - img [ref=e15]
+  - generic [ref=e17]: Press Space or Arrow Right to advance
